@@ -7,6 +7,9 @@
 <title>주식회사 에슬레나 | 국내 유통·일본 수출 유통 전문 | ESLENA Inc.</title>
 <meta name="description" content="주식회사 에슬레나는 국내 로컬 유통과 일본 수출 유통을 전문으로 합니다. 국내 온라인·오프라인부터 일본 드럭스토어·헤어살롱·코리아타운까지 브랜드의 판로를 엽니다.">
 <link rel="canonical" href="https://about.eslena.co.kr/">
+<link rel="alternate" hreflang="ko" href="https://about.eslena.co.kr/">
+<link rel="alternate" hreflang="en" href="https://about.eslena.co.kr/?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://about.eslena.co.kr/">
 <meta name="theme-color" content="#1C2321">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -430,6 +433,12 @@ footer .logo{color:#E9E6E0;font-size:15px}
   function setLang(l){ root.classList.remove('l-ko','l-en'); root.classList.add('l-'+l); root.lang=l; document.querySelectorAll('.lang button').forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.set===l); }); try{localStorage.setItem(KEY,l)}catch(e){} }
   var init='ko'; try{ init=new URLSearchParams(location.search).get('lang')||localStorage.getItem(KEY)||((navigator.language||'ko').slice(0,2)==='ko'?'ko':'en'); }catch(e){}
   if(init!=='en') init='ko'; setLang(init);
+  try{ if(new URLSearchParams(location.search).get('lang')==='en'){
+    var T='ESLENA Inc. | Korean Distribution & Export Distribution to Japan', D='ESLENA Inc. is a Seoul-based distribution company specializing in domestic Korean retail and export distribution to Japan, from Korean online and offline channels to Japanese drugstores, hair salons and Koreatowns.';
+    document.title=T; var q=function(sel,attr,v){var e=document.querySelector(sel); if(e) e.setAttribute(attr,v);};
+    q('meta[name="description"]','content',D); q('meta[property="og:title"]','content',T); q('meta[property="og:description"]','content',D);
+    q('link[rel="canonical"]','href','https://about.eslena.co.kr/?lang=en'); q('meta[property="og:url"]','content','https://about.eslena.co.kr/?lang=en');
+  } }catch(e){}
   document.querySelectorAll('.lang button').forEach(function(b){ b.addEventListener('click', function(){ setLang(b.dataset.set); }); });
   var header=document.getElementById('top'), nav=document.getElementById('nav'), btn=document.getElementById('menuBtn');
   function onScroll(){ header.classList.toggle('solid', window.scrollY > window.innerHeight*0.6); }
