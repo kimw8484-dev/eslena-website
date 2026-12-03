@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>주식회사 에슬레나 | ESLENA Inc.</title>
+    <link>https://about.eslena.co.kr/</link>
+    <description>국내 로컬 유통과 일본 수출 유통 전문 기업, 주식회사 에슬레나</description>
+    <language>ko</language>
+    <lastBuildDate>Fri, 04 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <atom:link href="https://about.eslena.co.kr/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>주식회사 에슬레나 | 국내 유통·일본 수출 유통 전문</title>
+      <link>https://about.eslena.co.kr/</link>
+      <guid isPermaLink="true">https://about.eslena.co.kr/</guid>
+      <description>주식회사 에슬레나는 국내 로컬 유통과 일본 수출 유통을 전문으로 합니다. 국내 온라인·오프라인부터 일본 드럭스토어·헤어살롱·코리아타운까지 브랜드의 판로를 엽니다.</description>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>ESLENA Inc. | Korea Distribution &amp; Japan Export</title>
+      <link>https://about.eslena.co.kr/?lang=en</link>
+      <guid isPermaLink="true">https://about.eslena.co.kr/?lang=en</guid>
+      <description>ESLENA Inc. specializes in domestic distribution in Korea and export distribution to Japan.</description>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+  </channel>
+</rss>
